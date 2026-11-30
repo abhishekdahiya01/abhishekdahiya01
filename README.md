@@ -164,6 +164,8 @@ A seller backend system designed for managing seller accounts and product operat
 
 ---
 
+<!-- ===================== CONTRIBUTION STREAK ===================== -->
+
 ## 🔥 Contribution Streak
 
 <p align="center">
@@ -180,7 +182,7 @@ A seller backend system designed for managing seller accounts and product operat
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekdahiya01&theme=tokyo-night&hide_border=true&area=true&custom_title=Daily%20Commit%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishekdahiya01&theme=tokyo-night&area=true&hide_border=true&custom_title=Daily%20Commit%20Activity" width="100%" />
 
 </p>
 
@@ -192,7 +194,7 @@ A seller backend system designed for managing seller accounts and product operat
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekdahiya01&theme=react-dark&hide_border=true&area=true&custom_title=Commit%20History%20%7C%20Daily%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishekdahiya01&theme=react-dark&area=true&hide_border=true&custom_title=Commit%20History%20Peaks" width="100%" />
 
 </p>
 
