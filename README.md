@@ -174,11 +174,45 @@ A seller backend system designed for managing seller accounts and product operat
 
 ---
 
-## 📈 Contribution Graph
+<!-- ===================== DAILY COMMIT ACTIVITY ===================== -->
+
+## 📅 Daily Commit Activity
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekdahiya01&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekdahiya01&theme=tokyo-night&hide_border=true&area=true&custom_title=Daily%20Commit%20Activity" width="100%" />
+
+</p>
+
+---
+
+<!-- ===================== CONTRIBUTION CALENDAR ===================== -->
+
+## 🗓️ Contribution Calendar
+
+<p align="center">
+
+<img src="https://ghchart.rshah.org/2563eb/abhishekdahiya01" width="100%" />
+
+</p>
+
+---
+
+<!-- ===================== CONTRIBUTION SUMMARY ===================== -->
+
+## 📈 GitHub Contribution Summary
+
+<p align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishekdahiya01&theme=tokyonight" width="100%" />
+
+</p>
+
+<p align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhishekdahiya01&theme=tokyonight&utcOffset=5.5" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishekdahiya01&theme=tokyonight" />
 
 </p>
 
@@ -231,6 +265,8 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)
 </p>
 
 ---
+
+<!-- ===================== FOOTER ===================== -->
 
 <div align="center">
 
