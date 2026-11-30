@@ -174,13 +174,25 @@ A seller backend system designed for managing seller accounts and product operat
 
 ---
 
-<!-- ===================== DAILY COMMIT ACTIVITY ===================== -->
+<!-- ===================== GRAPH 1 ===================== -->
 
-## 📅 Daily Commit Activity
+## 📊 Daily Commit Activity
 
 <p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekdahiya01&theme=tokyo-night&hide_border=true&area=true&custom_title=Daily%20Commit%20Activity" width="100%" />
+
+</p>
+
+---
+
+<!-- ===================== GRAPH 2 ===================== -->
+
+## 🚀 Commit History Peaks
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekdahiya01&theme=react-dark&hide_border=true&area=true&custom_title=Commit%20History%20%7C%20Daily%20Activity" width="100%" />
 
 </p>
 
