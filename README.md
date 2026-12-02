@@ -222,17 +222,7 @@ A seller backend system designed for managing seller accounts and product operat
 
 </p>
 
----
 
-<!-- ===================== CONTRIBUTION CALENDAR ===================== -->
-
-## 🗓️ Contribution Calendar
-
-<p align="center">
-
-<img src="https://ghchart.rshah.org/2563eb/abhishekdahiya01" width="100%" />
-
-</p>
 
 ---
 
